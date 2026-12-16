@@ -1,0 +1,72 @@
+:root {
+  --colors-gradient-1: linear-gradient(225deg, #5f86f2 2.99%, #443d97 100%);
+  --colors-white: #fff;
+  --colors-black: #000;
+  --colors-green-300: #3effcd;
+  --colors-gray-100: #ededed;
+  --colors-gray-200: #d8d8d8;
+  --colors-gray-400: #959595;
+  --colors-gray-500: #707070;
+  --colors-gray-900: #3f3f3f;
+  --colors-gray-950: #2c2c2c;
+
+  --font-family: "Rubik", sans-serif;
+  --second-family: "Barlow", sans-serif;
+}
+
+/*
+.rubik-<uniquifier> {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+  */
+
+body {
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+header{
+    width: 100%;
+height: 300px;
+background-image: url('banner.jpg');background-image: url("./images/pattern-bg-desktop.png");
+background-size: cover; /* Ensures image covers the area */
+background-position: center; /* Centers the image */
+background-repeat: no-repeat; /* Prevents tiling */
+}
+h1 {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: -0.01em;
+  text-align: center;
+  color: var(--colors-white);
+  
+}
+
+.info {
+  display: flex;
+  justify-content: space-around;
+}
+.inform {
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 26px;
+  line-height: 100%;
+  letter-spacing: -0.01em;
+  color: var(--colors-gray-950);
+}
+.info-item p {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0.15em;
+  color: var(--colors-gray-950);
+  opacity: 0.5;
+}

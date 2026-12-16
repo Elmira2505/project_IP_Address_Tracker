@@ -43,28 +43,37 @@
     </style>
   </head>
   <body>
+    <div class="container">
     <header>
-    
       <h1>IP Address Tracker</h1>
-      <div>
-        <input
-          id="ip-input"
-          type="text"
-          placeholder="
-    Search for any IP address or domain"
-        />
-        <button id="search-button">Search</button>
-      </div>
+     <div class="search-wrapper">
+  <label for="ip-input" class="info-label">
+    Format IPv4 Address: 0.0.0.0 – 255.255.255.255
+  </label>
+
+  <div class="search-container">
+    <input
+      id="ip-input"
+      type="text"
+      placeholder="Search for any IP address or domain"
+      pattern="^(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])(\.(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])){3}$"
+    />
+
+    <button id="search-button" type="button">
+      <img src="./images/icon-arrow.svg" alt="" />
+    </button>
+  </div>
+</div>
       <section class="info">
-        <div class="info-item">
-          <p class="info-item-label">IP Address</p>
+        <div class="info-item border">
+          <p >IP Address</p>
           <h2 id="ip-address" class="inform">Location</h2>
         </div>
-        <div class="info-item">
+        <div class="info-item border">
           <p>Location</p>
           <h2 id="location" class="inform">Location</h2>
         </div>
-        <div class="info-item">
+        <div class="info-item border">
           <p>Timezone</p>
           <h2 id="timezone" class="inform">Location</h2>
         </div>
@@ -78,15 +87,14 @@
       <div id="map"></div>
     </main>
 
-    IP Address Location Timezone UTC
-    <!-- add offset value dynamically using the API -->
-    ISP
+   
     <div id="map" style="height: 400px"></div>
     <footer class="attribution">
       Challenge by
       <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
       Coded by <a href="#">Your Name Here</a>.
     </footer>
+    </div>
 
     <script type="module">
       import { LeafletMap, TileLayer } from "leaflet";

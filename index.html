@@ -17,88 +17,78 @@
       href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.css"
-    />
-    <script type="importmap">
-      {
-        "imports": {
-          "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.6/dist/leaflet.js"
-        }
-      }
-    </script>
+   
+     
+  
     <link rel="stylesheet" href="./styles.css" />
     <title>Frontend Mentor | IP Address Tracker</title>
 
-    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-    <style>
-      .attribution {
-        font-size: 0.6875rem;
-        text-align: center;
-      }
-      .attribution a {
-        color: hsl(228, 45%, 44%);
-      }
-    </style>
+
   </head>
   <body>
     <div class="container">
-    <header>
-      <h1>IP Address Tracker</h1>
-     <div class="search-wrapper">
-  <label for="ip-input" class="info-label">
-    Format IPv4 Address: 0.0.0.0 – 255.255.255.255
-  </label>
+      <header>
+        <div class="header">
 
-  <div class="search-container">
-    <input
-      id="ip-input"
-      type="text"
-      placeholder="Search for any IP address or domain"
-      pattern="^(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])(\.(25[0-5]|2[0-4][0-9]|1[0-9]{2}|[1-9]?[0-9])){3}$"
-    />
+          IP Address Tracker
+        </div>
+        <div class="search-wrapper">
+          <form id="search-form">
 
-    <button id="search-button" type="button">
-      <img src="./images/icon-arrow.svg" alt="" />
-    </button>
-  </div>
-</div>
-      <section class="info">
-        <div class="info-item border">
-          <p >IP Address</p>
-          <h2 id="ip-address" class="inform">Location</h2>
+            <label for="ip-input" class="info-label">
+              Format IPv4 Address: 0.0.0.0 – 255.255.255.255
+            </label>
+            
+            <div class="search-container">
+              <input
+              id="ip-input"
+              type="text"
+              placeholder="Search for any IP address or domain"
+              pattern="^((25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)\.){3}(25[0-5]|2[0-4]\d|1\d\d|[1-9]?\d)$"
+              />
+              
+              <button id="search-button" type="submit">
+                <img src="./images/icon-arrow.svg" alt="arror picture" />
+              </button>
+            </div>
+          </form>
         </div>
-        <div class="info-item border">
-          <p>Location</p>
-          <h2 id="location" class="inform">Location</h2>
-        </div>
-        <div class="info-item border">
-          <p>Timezone</p>
-          <h2 id="timezone" class="inform">Location</h2>
-        </div>
-        <div class="info-item">
-          <p>ISP</p>
-          <h2 id="isp" class="inform">Location</h2>
-        </div>
-      </section>
-    </header>
-    <main>
-      <div id="map"></div>
-    </main>
+        <section class="info">
+          <div class="info-item border">
+            <p>IP Address</p>
+            <h2 id="ip-address" class="inform">Location</h2>
+          </div>
+          <div class="info-item border">
+            <p>Location</p>
+            <h2 id="location" class="inform">Location</h2>
+          </div>
+          <div class="info-item border">
+            <p>Timezone</p>
+            <h2 id="timezone" class="inform">Location</h2>
+          </div>
+          <div class="info-item">
+            <p>ISP</p>
+            <h2 id="isp" class="inform">Location</h2>
+          </div>
+        </section>
+      </header>
+      <main>
+             <div id="map" class="map-section">
 
-   
-    <div id="map" style="height: 400px"></div>
-    <footer class="attribution">
-      Challenge by
-      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
-      Coded by <a href="#">Your Name Here</a>.
-    </footer>
+        </div>
+
+      </main>
+
+     
+      <footer class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a
+        >. Coded by <a href="#">Your Name Here</a>.
+      </footer>
     </div>
-
-    <script type="module">
-      import { LeafletMap, TileLayer } from "leaflet";
-      // the map code goes here
-    </script>
+    
+    <script type="module" src="./src/main.ts"></script>
+     
+ 
   </body>
 </html>

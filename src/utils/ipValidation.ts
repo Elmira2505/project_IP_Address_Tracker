@@ -1,3 +1,4 @@
+/*
 const ipInput = document.querySelector<HTMLInputElement>("#ip-input");
 const searchButton =
   document.querySelector<HTMLButtonElement>("#search-button");
@@ -20,3 +21,4 @@ searchButton?.addEventListener("click", () => {
 
   console.log("Valid IP:", ip);
 });
+*/

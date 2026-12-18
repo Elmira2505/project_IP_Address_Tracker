@@ -18,20 +18,24 @@ console.log(ipAddressElem, locationElem, timezoneElem, ispElem);
 
 
 function displayIpInfo(data: any): void {
-  if (!data) return 
-    if (ipAddressElem) {
-      ipAddressElem.innerText = data.ip;
-    }
-    if (locationElem) {
-      locationElem.innerText = `${data.location.city}, ${data.location.region}`;
-    }
-    if (timezoneElem) {
-      timezoneElem.innerText = `UTC ${data.location.timezone}`;
-    }
-    if (ispElem) {
-      ispElem.innerText = data.isp;
-    }
+  if (!data) return;
 
+  if (ipAddressElem) {
+    ipAddressElem.innerText = data.ip ?? "Unknown IP";
+  }
+
+  if (locationElem) {    
+    locationElem.innerText = `${data.location.city}, ${data.location.region}`;
+  }
+
+  if (timezoneElem) {
+    timezoneElem.innerText =
+      `UTC ${data.location?.timezone || "Unknown"}`;
+  }
+
+  if (ispElem) {
+    ispElem.innerText = data.isp || "Unknown ISP";
+  }
 }
 async function updateIpTracker(ip: string): Promise<void> {
   try {

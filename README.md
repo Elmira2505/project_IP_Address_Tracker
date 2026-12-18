@@ -1,5 +1,5 @@
 # Frontend Mentor - IP address tracker
-// https://docs.google.com/spreadsheets/d/1TwSiWsXZjODxJYgL9psWjxgLa-UcxQf-emwB4X1FNe4/edit?gid=1677343311#gid=1677343311
+
 ![Design preview for the IP address tracker coding challenge](preview.jpg)
 
 ## Welcome! 👋

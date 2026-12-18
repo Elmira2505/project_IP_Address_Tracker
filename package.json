@@ -14,8 +14,8 @@
   "description": "![Design preview for the IP address tracker coding challenge](preview.jpg)",
   "main": "index.js",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "npm run dev",
+    "build": "tsc",
     "preview": "vite preview"
   },
   "keywords": [],

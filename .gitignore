@@ -1,42 +1,17 @@
-# Design files (please do not remove 🙂)
-*.sketch
-*.fig
-*.xd
-/design
+# Зависимости (их скачивают через npm install, на GitHub заливать не нужно)
+node_modules/
 
-# Dependencies
-/node_modules
-/dist
-/.pnp
-.pnp.js
-yarn.debug.log*
-yarn.error.log*
-npm-debug.log*
-
-# Environment and secrets
+# Секретные ключи и локальные настройки
 .env
 .env.local
-.env.development.local
-.env.test.local
-.env.production.local
 
-# Testing
-/coverage
-
-# Production
-/build
-/dist
-/.next
-/out
-
-# IDEs and editors
-/.idea
-/.vscode
-*.swp
-*.swo
-
-# Misc
-*.log
-*.pem
+# Системные файлы Mac и Windows
 .DS_Store
 Thumbs.db
+
+# Локальные настройки редакторов
+.vscode/
+.idea/
+
+# Логи ошибок
+npm-debug.log*
